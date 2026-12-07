@@ -143,6 +143,26 @@ java -cp "build;lib/*" Main
 - Standalone desktop application
 - Integrated inventory and billing management
 
+## Application Screenshots
+
+The following screenshots demonstrate the user interface
+and functionality of the College Canteen Management System.
+
+![Application Screen 1](Java%20project%20screenshots/Screenshot%202026-12-07%20154414.png)
+
+![Application Screen 2](Java%20project%20screenshots/Screenshot%202026-12-07%20154443.png)
+
+![Application Screen 3](Java%20project%20screenshots/Screenshot%202026-12-07%20154458.png)
+
+![Application Screen 4](Java%20project%20screenshots/Screenshot%202026-12-07%20154515.png)
+
+![Application Screen 5](Java%20project%20screenshots/Screenshot%202026-12-07%20154532.png)
+
+![Application Screen 6](Java%20project%20screenshots/Screenshot%202026-12-07%20154549.png)
+
+![Application Screen 7](Java%20project%20screenshots/Screenshot%202026-12-07%20154605.png)
+
+---
 ## Future Scope
 
 - QR code-based ordering
